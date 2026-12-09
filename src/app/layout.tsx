@@ -1,8 +1,9 @@
-
 import type { Metadata } from "next";
 import { Barlow_Condensed, Manrope } from "next/font/google";
 import "./globals.css";
 import KrknFooter from "@/components/layout/KrknFooter";
+import ClarityAnalytics from "@/components/analytics/ClarityAnalytics";
+import ExhibaAnalytics from "@/components/analytics/ExhibaAnalytics";
 
 const barlow = Barlow_Condensed({
   subsets: ["latin"],
@@ -32,6 +33,8 @@ export default function RootLayout({
       <body
         className={`${barlow.variable} ${manrope.variable} antialiased`}
       >
+        <ClarityAnalytics />
+        <ExhibaAnalytics />
         {children}
         <KrknFooter />
       </body>

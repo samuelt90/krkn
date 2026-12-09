@@ -1,4 +1,3 @@
-
 export type StoreCategory =
   | "drop"
   | "camisetas"
@@ -35,7 +34,7 @@ export const storeProducts: StoreProduct[] = [
     name: "KRKN / BLACK GRAPHIC",
     category: "camisetas",
     image: "/images/store/store-01.png",
-    price: null,
+    price: 150,
     sizes: ["S", "M", "L", "XL"],
     description: "Camiseta oversized negra de acabado lavado.",
   },
@@ -44,7 +43,7 @@ export const storeProducts: StoreProduct[] = [
     name: "KRKN / OLIVE CARGO",
     category: "pantalones",
     image: "/images/store/store-02.png",
-    price: null,
+    price: 275,
     sizes: ["S", "M", "L", "XL"],
     description: "Pantalón cargo oliva de silueta amplia.",
   },
@@ -53,7 +52,7 @@ export const storeProducts: StoreProduct[] = [
     name: "KRKN / ARCHIVE TEE",
     category: "camisetas",
     image: "/images/store/store-03.png",
-    price: null,
+    price: 175,
     sizes: ["S", "M", "L", "XL"],
     description: "Camiseta oversized beige con gráfico de archivo.",
   },
@@ -62,7 +61,7 @@ export const storeProducts: StoreProduct[] = [
     name: "KRKN / WASHED HOODIE",
     category: "hoodies",
     image: "/images/store/store-04.png",
-    price: null,
+    price: 250,
     sizes: ["S", "M", "L", "XL"],
     description: "Hoodie gris lavado con bolsillo frontal.",
   },
@@ -71,7 +70,7 @@ export const storeProducts: StoreProduct[] = [
     name: "KRKN / UTILITY VEST",
     category: "chalecos",
     image: "/images/store/store-05.png",
-    price: null,
+    price: 225,
     sizes: ["S", "M", "L", "XL"],
     description: "Chaleco utility con múltiples bolsillos.",
   },
@@ -80,7 +79,7 @@ export const storeProducts: StoreProduct[] = [
     name: "KRKN / BLACK BOMBER",
     category: "chaquetas",
     image: "/images/store/store-06.png",
-    price: null,
+    price: 350,
     sizes: ["S", "M", "L", "XL"],
     description: "Bomber negra con cierre frontal.",
   },
